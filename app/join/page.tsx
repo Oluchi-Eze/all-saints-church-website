@@ -155,7 +155,7 @@ export default function ContactPage() {
                       </h3>
 
                       <p className="text-blue-100/70 text-sm leading-relaxed">
-                        Snijdersstraat 129<br />
+                        Snijdersstraat 119<br />
                         8223 AA Lelystad<br />
                         Netherlands
                       </p>
@@ -182,7 +182,7 @@ export default function ContactPage() {
                     </div>
                   </div>
 
-                  {/* PHONE */}
+                  {/* PRONE */}
                   <div className="flex items-start gap-5">
                     <div className="shrink-0 w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center border border-white/10">
                       <Phone size={22} className="text-blue-300" />
@@ -224,7 +224,7 @@ export default function ContactPage() {
 
                 <div className="w-full h-64 overflow-hidden rounded-2xl border border-gray-100">
                   <iframe
-                    src="https://maps.google.com/maps?q=Snijdersstraat%20129%2C%208223%20AA%20Lelystad%2C%20Netherlands&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    src="https://maps.google.com/maps?q=Snijdersstraat%20119%2C%208223%20AA%20Lelystad%2C%20Netherlands&t=&z=15&ie=UTF8&iwloc=&output=embed"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
@@ -236,7 +236,7 @@ export default function ContactPage() {
                 </div>
 
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Snijdersstraat+129%2C+8223+AA+Lelystad%2C+Netherlands"
+                  href="https://www.google.com/maps/search/?api=1&query=Snijdersstraat+119%2C+8223+AA+Lelystad%2C+Netherlands"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 flex items-center justify-center gap-2 w-full py-4 rounded-xl bg-blue-50 text-blue-900 font-bold text-sm hover:bg-blue-100 transition-colors"
