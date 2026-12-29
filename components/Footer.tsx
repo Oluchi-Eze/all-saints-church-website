@@ -57,7 +57,7 @@ export default function Footer() {
           <ul className="space-y-4 text-sm text-blue-100/80">
             <li className="flex items-start gap-3">
               <MapPin size={18} className="text-blue-400 shrink-0" />
-              <span>Snijderstraat 129 8223 AA, Lelystad, Flevoland<br />Netherlands</span>
+              <span>Snijderstraat 119 8223 AA, Lelystad, Flevoland<br />Netherlands</span>
             </li>
             <li className="flex items-center gap-3">
               <Phone size={18} className="text-blue-400 shrink-0" />

@@ -224,7 +224,7 @@ export default function ContactPage() {
 
                 <div className="w-full h-64 overflow-hidden rounded-2xl border border-gray-100">
                   <iframe
-                    src="https://maps.google.com/maps?q=Snijdersstraat%20119%2C%208223%20AA%20Lelystad%2C%20Netherlands&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    src="https://www.google.com/maps/place/All+Saints'+Church,+Lelystad/@52.5195208,5.4815531,17z/data=!3m1!4b1!4m6!3m5!1s0x47c62771bf18da6f:0xdefa5e6b0e2d1cc0!8m2!3d52.5195176!4d5.4841334!16s%2Fg%2F11_1jd_sxc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
@@ -236,7 +236,7 @@ export default function ContactPage() {
                 </div>
 
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Snijdersstraat+119%2C+8223+AA+Lelystad%2C+Netherlands"
+                  href="https://www.google.com/maps/place/All+Saints'+Church,+Lelystad/@52.5195208,5.4815531,17z/data=!3m1!4b1!4m6!3m5!1s0x47c62771bf18da6f:0xdefa5e6b0e2d1cc0!8m2!3d52.5195176!4d5.4841334!16s%2Fg%2F11_1jd_sxc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-4 flex items-center justify-center gap-2 w-full py-4 rounded-xl bg-blue-50 text-blue-900 font-bold text-sm hover:bg-blue-100 transition-colors"

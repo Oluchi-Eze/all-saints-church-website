@@ -94,7 +94,6 @@ export default function Navbar() {
               <BookOpen size={20} /> Bible Gateway
             </Link>
             <Link href="/sermons" onClick={() => setIsOpen(false)}>Sermons</Link>
-            <Link href="/give" onClick={() => setIsOpen(false)}>Give</Link>
             <Link href="/join" onClick={() => setIsOpen(false)} className="bg-white text-blue-900 py-4 rounded-xl">Connect</Link>
           </motion.div>
         )}
