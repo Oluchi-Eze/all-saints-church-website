@@ -12,7 +12,8 @@ import {
   AlertCircle,
   Loader2,
   Navigation,
-  ArrowRight
+  ArrowRight,
+  Link
 } from 'lucide-react'
 import { sendEmail } from '@/app/actions/sendEmail'
 
@@ -478,6 +479,12 @@ export default function ContactPage() {
             At All Saints' Church, Lelystad, there is a place for you.
             Come and experience faith, fellowship and the love of Christ.
           </p>
+
+        <Link 
+        href='https://g.page/r/CcAcLQ5rXvreEAE/review'
+        className="bg-white text-blue-900 px-6 py-2 rounded-full hover:bg-blue-100 transition shadow-xl font-bold normal-case tracking-normal"
+          >
+          </Link>
 
         </div>
       </section>
