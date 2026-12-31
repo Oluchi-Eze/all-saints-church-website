@@ -2,7 +2,9 @@
 'use client'
 import { useState, useEffect, useRef } from 'react'
 import { BookOpen, Search, ChevronLeft, ChevronRight, ListFilter, HelpCircle, Globe, Hash } from 'lucide-react'
-import Link from 'next/link'
+import {
+  ArrowRight,
+} from 'lucide-react'
 
 const OLD_TESTAMENT = [
   "Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Joshua", "Judges", "Ruth",
@@ -390,6 +392,15 @@ export default function UltimateBibleGateway() {
                 >
                   Next &rarr;
                 </button>
+                <a
+  href="https://g.page/r/CcAcLQ5rXvreEAE/review"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-2 mt-8 bg-white text-blue-950 px-8 py-4 rounded-full font-bold text-sm hover:bg-blue-100 transition-all shadow-lg"
+>
+  Share Your Experience
+  <ArrowRight size={18} /> 
+</a>
               </div>
             </div>
           </div>

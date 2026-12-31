@@ -3,6 +3,9 @@
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import DailyDevotion from '@/components/DailyDevotion'
+import {
+  ArrowRight,
+} from 'lucide-react'
 
 export default function Home() {
   return (
@@ -97,6 +100,15 @@ export default function Home() {
              </div>
              <div className="absolute -bottom-8 -left-8 w-64 h-64 bg-blue-50 rounded-full z-0 opacity-50" />
           </motion.div>
+                <a
+  href="https://g.page/r/CcAcLQ5rXvreEAE/review"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-2 mt-8 bg-white text-blue-950 px-80 py-40 rounded-full font-bold text-sm hover:bg-blue-100 transition-all shadow-lg"
+>
+  Share Your Experience
+  <ArrowRight size={18} /> 
+</a>
         </div>
       </section>
 

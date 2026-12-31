@@ -480,12 +480,15 @@ export default function ContactPage() {
             Come and experience faith, fellowship and the love of Christ.
           </p>
 
-        <Link 
-        href='https://g.page/r/CcAcLQ5rXvreEAE/review'
-        className="bg-white text-blue-900 px-6 py-2 rounded-full hover:bg-blue-100 transition shadow-xl font-bold normal-case tracking-normal"
-          >
-          </Link>
-
+          <a
+  href="https://g.page/r/CcAcLQ5rXvreEAE/review"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-2 mt-8 bg-white text-blue-950 px-8 py-4 rounded-full font-bold text-sm hover:bg-blue-100 transition-all shadow-lg"
+>
+  Share Your Experience
+  <ArrowRight size={18} />
+</a>
         </div>
       </section>
 

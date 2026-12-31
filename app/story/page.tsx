@@ -1,5 +1,8 @@
 'use client'
 import { motion } from 'framer-motion'
+import {
+  ArrowRight,
+} from 'lucide-react'
 
 export default function StoryPage() {
   return (
@@ -73,6 +76,15 @@ export default function StoryPage() {
             </div>
           </motion.div>
         </section>
+                <a
+  href="https://g.page/r/CcAcLQ5rXvreEAE/review"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="inline-flex items-center gap-2 mt-8 bg-white text-blue-950 px-8 py-4 rounded-full font-bold text-sm hover:bg-blue-100 transition-all shadow-lg"
+>
+  Share Your Experience
+  <ArrowRight size={18} /> 
+</a>
       </div>
     </main>
   )
