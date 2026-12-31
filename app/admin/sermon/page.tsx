@@ -4,8 +4,6 @@ import { useState, useTransition } from 'react';
 import { addSermon } from '@/app/actions/addSermon';
 import { CheckCircle2, AlertCircle, Loader2, Upload } from 'lucide-react';
 
-export const revalidate = 180; // Refreshes automatically every 3 minutes (180 seconds)
-
 export default function SermonAdminApp() {
   const [isPending, startTransition] = useTransition();
   const [status, setStatus] = useState<{ type: 'success' | 'error'; message: string } | null>(null);
