@@ -100,17 +100,20 @@ export default function Home() {
              </div>
              <div className="absolute -bottom-8 -left-8 w-64 h-64 bg-blue-50 rounded-full z-0 opacity-50" />
           </motion.div>
-                <a
-  href="https://g.page/r/CcAcLQ5rXvreEAE/review"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="inline-flex items-center gap-2 mt-8 bg-white text-blue-950 px-80 py-40 rounded-full font-bold text-sm hover:bg-blue-100 transition-all shadow-lg"
->
-  Share Your Experience
-  <ArrowRight size={18} /> 
-</a>
+                
         </div>
       </section>
+<div className="flex justify-center w-full mt-8">
+  <a
+    href="https://g.page/r/CcAcLQ5rXvreEAE/review"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 bg-blue-90 text-blue-950 px-16 py-8 rounded-full font-bold text-md hover:bg-blue-200 transition-all shadow-xl"
+  >
+    Share Your Experience
+    <ArrowRight size={18} />
+  </a>
+</div>
 
       {/* Automated Daily Devotion Section */}
       <section className="py-24 px-6 max-w-7xl mx-auto bg-white border-t border-gray-100">

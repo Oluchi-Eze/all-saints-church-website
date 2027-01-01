@@ -13,7 +13,6 @@ import {
   Loader2,
   Navigation,
   ArrowRight,
-  Link
 } from 'lucide-react'
 import { sendEmail } from '@/app/actions/sendEmail'
 
@@ -452,12 +451,24 @@ export default function ContactPage() {
                 )}
 
               </div>
+              <div className="flex justify-center w-full mt-8">
+  <a
+    href="https://g.page/r/CcAcLQ5rXvreEAE/review"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center gap-2 bg-blue-90 text-blue-950 px-16 py-8 rounded-full font-bold text-md hover:bg-blue-200 transition-all shadow-xl"
+  >
+    Share Your Experience
+    <ArrowRight size={18} />
+  </a>
+</div>
 
             </motion.div>
 
           </div>
         </div>
       </section>
+      
 
       {/* BOTTOM CALL TO ACTION */}
       <section className="bg-blue-950 py-20 px-6 text-center relative overflow-hidden">
@@ -480,15 +491,6 @@ export default function ContactPage() {
             Come and experience faith, fellowship and the love of Christ.
           </p>
 
-          <a
-  href="https://g.page/r/CcAcLQ5rXvreEAE/review"
-  target="_blank"
-  rel="noopener noreferrer"
-  className="inline-flex items-center gap-2 mt-8 bg-white text-blue-950 px-8 py-4 rounded-full font-bold text-sm hover:bg-blue-100 transition-all shadow-lg"
->
-  Share Your Experience
-  <ArrowRight size={18} />
-</a>
         </div>
       </section>
 
